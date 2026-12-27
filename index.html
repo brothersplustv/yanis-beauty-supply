@@ -4,28 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yani's Beauty Supply — Productos Profesionales VERENIZE</title>
-<meta name="description" content="Tienda de productos profesionales VERENIZE: tratamientos de keratina, cuidado capilar, kits y herramientas. Pedidos por WhatsApp. Precios + envío.">
+<meta name="description" content="Tienda de productos profesionales VERENIZE: tratamientos de keratina, cuidado capilar, kits y herramientas profesionales. Pedidos por WhatsApp. Precios + envío.">
 <style>
-:root{--oro:#b8912f;--oro2:#d4af37;--negro:#17130a;--crema:#faf6ee;--gris:#6f6a5e}
+:root{--oro:#b8912f;--oro2:#d4af37;--negro:#17130a;--crema:#faf6ee;--gris:#6f6a5e;--verde:#25d366}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--negro)}
-header{position:sticky;top:0;z-index:10;background:var(--negro);color:#f5ead2;display:flex;justify-content:space-between;align-items:center;padding:12px 18px}
-header .marca{font-size:1.25rem;letter-spacing:.5px}
-header .marca b{color:var(--oro2)}
-header a.wa{background:#25d366;color:#fff;text-decoration:none;padding:8px 14px;border-radius:20px;font-family:Arial,sans-serif;font-size:.9rem;font-weight:bold}
-.hero{text-align:center;padding:44px 18px 30px;background:linear-gradient(160deg,#221b0e,#17130a 60%);color:#f5ead2}
-.hero h1{font-size:2rem;line-height:1.2}
+header{position:sticky;top:0;z-index:20;background:var(--negro);color:#f5ead2;display:flex;justify-content:space-between;align-items:center;padding:10px 18px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-y{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:2px solid var(--oro2);border-radius:50%;color:var(--oro2);font-size:1.35rem;font-style:italic}
+.logo-txt{display:flex;flex-direction:column;line-height:1.05}
+.logo-nombre{font-size:1.3rem;font-style:italic;color:#f5ead2}
+.logo-sub{font-family:Arial,sans-serif;font-size:.62rem;letter-spacing:3.5px;color:var(--oro2)}
+header a.wa{background:var(--verde);color:#fff;text-decoration:none;padding:8px 14px;border-radius:20px;font-family:Arial,sans-serif;font-size:.9rem;font-weight:bold}
+.hero{position:relative;text-align:center;padding:64px 18px 54px;color:#fdf6e0;background:#17130a url('hero.jpg') center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,11,4,.72),rgba(15,11,4,.55) 50%,rgba(15,11,4,.82))}
+.hero>*{position:relative}
+.hero .logo{justify-content:center}
+.hero .logo-y{width:58px;height:58px;font-size:1.9rem}
+.hero .logo-nombre{font-size:2rem}
+.hero .logo-sub{font-size:.8rem;letter-spacing:5px}
+.hero h1{font-size:1.65rem;line-height:1.25;margin-top:20px;font-weight:normal}
 .hero h1 span{color:var(--oro2)}
-.hero p{margin:12px auto 0;max-width:560px;font-family:Arial,sans-serif;font-size:.98rem;color:#e8dcc0}
-.hero .cta{display:inline-block;margin-top:18px;background:var(--oro);color:#fff;padding:12px 26px;border-radius:26px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}
+.hero p{margin:12px auto 0;max-width:560px;font-family:Arial,sans-serif;font-size:.98rem;color:#eee0bc}
+.hero .cta{display:inline-block;margin-top:20px;background:var(--oro);color:#fff;padding:12px 26px;border-radius:26px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}
 .aviso{background:#f3e5bd;color:#5c4a12;text-align:center;padding:10px 14px;font-family:Arial,sans-serif;font-size:.92rem;border-bottom:1px solid #e2cd8d}
-.filtros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:18px 12px 4px}
-.chip{border:1px solid var(--oro);background:#fff;color:var(--negro);padding:7px 14px;border-radius:18px;cursor:pointer;font-family:Arial,sans-serif;font-size:.88rem}
-.chip.activa{background:var(--oro);color:#fff}
-.buscador{display:block;margin:12px auto 4px;width:min(420px,90%);padding:10px 14px;border:1px solid #d8c894;border-radius:22px;font-size:.95rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;padding:20px 16px 34px;max-width:1200px;margin:0 auto}
+.seccion{max-width:1200px;margin:0 auto;padding:26px 16px 4px}
+.seccion h2{font-size:1.45rem;text-align:center}
+.seccion h2::after{content:"";display:block;width:64px;height:3px;background:var(--oro2);margin:8px auto 0;border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;padding:20px 16px 30px;max-width:1200px;margin:0 auto}
+.grid-dest{padding-bottom:6px}
 .card{background:#fff;border:1px solid #eadfc2;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(60,45,5,.06)}
-.foto{position:relative;background:#fff;height:220px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.foto{position:relative;background:#fff;height:220px;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer}
 .foto img{width:100%;height:100%;object-fit:contain;padding:10px}
 .foto .iniciales{display:none;font-size:2rem;color:var(--oro);letter-spacing:2px}
 .foto.sin-foto{background:linear-gradient(150deg,#f7efdb,#efe3c2)}
@@ -40,197 +49,376 @@ header a.wa{background:#25d366;color:#fff;text-decoration:none;padding:8px 14px;
 .tachado{text-decoration:line-through;color:#a33;font-family:Arial,sans-serif;font-size:.9rem}
 .ahorro{color:#1d7a3a;font-family:Arial,sans-serif;font-size:.85rem;font-weight:bold}
 .consulta{font-family:Arial,sans-serif;color:var(--gris);font-size:.95rem}
-.btn{margin-top:auto;background:#25d366;color:#fff;text-align:center;text-decoration:none;padding:11px;border-radius:10px;font-family:Arial,sans-serif;font-weight:bold}
+.ver{background:none;border:none;color:var(--oro);font-family:Arial,sans-serif;font-size:.9rem;font-weight:bold;cursor:pointer;text-align:left;padding:0}
+.ver:hover{text-decoration:underline}
+.btn{margin-top:auto;background:var(--verde);color:#fff;text-align:center;text-decoration:none;padding:11px;border-radius:10px;font-family:Arial,sans-serif;font-weight:bold}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:8px 12px 4px}
+.chip{border:1px solid var(--oro);background:#fff;color:var(--negro);padding:7px 14px;border-radius:18px;cursor:pointer;font-family:Arial,sans-serif;font-size:.88rem}
+.chip.activa{background:var(--oro);color:#fff}
+.buscador{display:block;margin:12px auto 4px;width:min(420px,90%);padding:10px 14px;border:1px solid #d8c894;border-radius:22px;font-size:.95rem}
+.vacio{text-align:center;padding:30px;font-family:Arial,sans-serif;color:var(--gris);display:none}
+.faq{max-width:760px;margin:0 auto;padding:10px 16px 40px}
+.faq details{background:#fff;border:1px solid #eadfc2;border-radius:10px;margin-top:10px;padding:12px 16px}
+.faq summary{cursor:pointer;font-size:1.02rem}
+.faq details p{font-family:Arial,sans-serif;font-size:.93rem;color:#4c463a;margin-top:8px;line-height:1.5}
 footer{background:var(--negro);color:#e8dcc0;text-align:center;padding:26px 16px;font-family:Arial,sans-serif;font-size:.9rem}
 footer a{color:var(--oro2)}
-.vacio{text-align:center;padding:30px;font-family:Arial,sans-serif;color:var(--gris);display:none}
+.wa-flotante{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--verde);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);text-decoration:none}
+.wa-flotante svg{width:32px;height:32px;fill:#fff}
+.modal-fondo{display:none;position:fixed;inset:0;z-index:40;background:rgba(10,8,3,.66);align-items:flex-end;justify-content:center}
+.modal-fondo.abierto{display:flex}
+.modal{background:#fff;width:min(680px,100%);max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:0 0 22px;position:relative}
+@media(min-width:700px){.modal-fondo{align-items:center}.modal{border-radius:18px}}
+.modal .cerrar{position:absolute;top:10px;right:12px;z-index:2;background:rgba(0,0,0,.55);color:#fff;border:none;width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer}
+.modal .m-foto{background:#fff;height:300px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.modal .m-foto img{width:100%;height:100%;object-fit:contain;padding:14px}
+.modal .m-foto.sin-foto{background:linear-gradient(150deg,#f7efdb,#efe3c2)}
+.modal .m-foto .iniciales{display:none;font-size:2.6rem;color:var(--oro)}
+.modal .m-foto.sin-foto .iniciales{display:block}
+.modal .m-cuerpo{padding:16px 20px 0;display:flex;flex-direction:column;gap:10px}
+.modal h3{font-size:1.35rem}
+.modal .m-desc,.modal .m-ing{font-family:Arial,sans-serif;font-size:.95rem;line-height:1.55;color:#3d382c}
+.modal .m-ing b{color:var(--negro)}
 </style>
 </head>
 <body>
-<header><div class="marca">Yani's <b>Beauty Supply</b></div><a class="wa" href="https://wa.me/12397636628" target="_blank" rel="noopener">WhatsApp</a></header>
+<header><div class="logo"><span class="logo-y">Y</span><span class="logo-txt"><span class="logo-nombre">Yani's</span><span class="logo-sub">BEAUTY SUPPLY</span></span></div><a class="wa" href="https://wa.me/12397636628" target="_blank" rel="noopener">WhatsApp</a></header>
 <section class="hero">
+<div class="logo"><span class="logo-y">Y</span><span class="logo-txt"><span class="logo-nombre">Yani's</span><span class="logo-sub">BEAUTY SUPPLY</span></span></div>
 <h1>Productos profesionales <span>VERENIZE</span></h1>
 <p>Línea profesional de keratina y cuidado capilar. Soy asesora de la marca: pide conmigo tus productos originales, con atención personalizada.</p>
-<a class="cta" href="https://wa.me/12397636628" target="_blank" rel="noopener">Hacer un pedido</a>
+<a class="cta" href="#catalogo">Ver el catálogo</a>
 </section>
 <div class="aviso">Todos los precios son <b>+ envío</b>: el envío no está incluido y se confirma por WhatsApp según tu ciudad.</div>
+<section class="seccion"><h2>Los más vendidos</h2></section>
+<main class="grid grid-dest">
+<article class="card " data-cat="Tratamientos" data-name="tratamiento de keratina"><div class="foto" title="Ver detalles"><img src="productos/keratina.jpg" alt="Tratamiento de Keratina" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+    <div class="cuerpo"><h3>Tratamiento de Keratina</h3><p class="nota">Incluye: Kit + Peine + Brocha</p><label class="sel">Presentación <select class="variante"><option value="0">100 ml — $40.00</option><option value="1" selected>300 ml — $120.00</option><option value="2">1000 ml — $249.00</option></select></label>
+        <p class="precio"><span class="monto">$120.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Tratamiento de Keratina", "desc": "Tratamiento capilar reconstructor, hidratante y antifrizz, para todo tipo de cabello. Su pH ácido aporta fuerza, suavidad y brillo, elimina hasta el 100% del frizz y brinda un efecto liso hasta por 6 meses.", "ing": "", "img": "productos/keratina.jpg", "consulta": "", "def": 1, "precios": [40, 120, 249], "textos": ["100 ml", "300 ml", "1000 ml"]}</script></article>
+<article class="card " data-cat="Tratamientos" data-name="mascarilla mágica nutritiva"><div class="foto" title="Ver detalles"><img src="productos/mascarilla.jpg" alt="Mascarilla Mágica Nutritiva" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">MA</span></div>
+    <div class="cuerpo"><h3>Mascarilla Mágica Nutritiva</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>100 ml — $40.00</option><option value="1">500 ml — $40.00</option></select></label>
+        <p class="precio"><span class="monto">$40.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Mascarilla Mágica Nutritiva", "desc": "Tratamiento restaurador en crema de alta tecnología molecular. Reconstruye e hidrata la hebra capilar, devuelve la elasticidad, la suavidad y el brillo natural, reduce el volumen y elimina el frizz.", "ing": "Keratina hidrolizada, colágeno, aceite de marula y jojoba.", "img": "productos/mascarilla.jpg", "consulta": "", "def": 0, "precios": [40, 40], "textos": ["100 ml", "500 ml"]}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="tratamiento leave in"><div class="foto" title="Ver detalles"><img src="productos/leavein.jpg" alt="Tratamiento Leave In" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+    <div class="cuerpo"><h3>Tratamiento Leave In</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>100 ml — $35.00</option><option value="1">300 ml — $35.00</option></select></label>
+        <p class="precio"><span class="monto">$35.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Tratamiento Leave In", "desc": "Fórmula de uso diario libre de sulfatos y parabenos que reestructura e hidrata la hebra capilar.", "ing": "Keratina hidrolizada, aceite de jojoba, aceite de argán, proteínas, aloe y romero.", "img": "productos/leavein.jpg", "consulta": "", "def": 0, "precios": [35, 35], "textos": ["100 ml", "300 ml"]}</script></article>
+<article class="card " data-cat="Kits" data-name="travel kit"><div class="foto" title="Ver detalles"><img src="productos/travel-kit.jpg" alt="Travel Kit" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+    <div class="cuerpo"><h3>Travel Kit</h3><p class="nota">Shampoo Mant., Acondicionador Mant., Mascarilla Mágica, Sérum de Argán y Leave In</p>
+        <p class="precio"><span class="monto">$70.00</span> <span class="envio">+ envío</span></p><p><span class="tachado">$113.00</span> <span class="ahorro">Ahorras $43.00</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Travel Kit", "desc": "Toda la línea en tamaño de viaje: shampoo y acondicionador de mantenimiento, mascarilla mágica nutritiva, sérum de argán y leave in, en presentaciones de 100 ml.", "ing": "", "img": "productos/travel-kit.jpg", "consulta": "", "def": 0, "precios": [70], "textos": ["Kit"]}</script></article>
+</main>
+<section class="seccion" id="catalogo"><h2>Catálogo completo</h2></section>
 <nav class="filtros"><button class="chip activa" data-cat="Todos">Todos</button><button class="chip" data-cat="Tratamientos">Tratamientos</button><button class="chip" data-cat="Cuidado diario">Cuidado diario</button><button class="chip" data-cat="Herramientas">Herramientas</button><button class="chip" data-cat="Reparación avanzada">Reparación avanzada</button><button class="chip" data-cat="Material profesional">Material profesional</button><button class="chip" data-cat="Kits">Kits</button></nav>
 <input class="buscador" id="buscar" type="search" placeholder="Buscar un producto…">
 <main class="grid" id="grid">
-<article class="card" data-cat="Tratamientos" data-name="tratamiento de keratina"><div class="foto"><img src="productos/keratina.jpg" alt="Tratamiento de Keratina" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
-    <div class="cuerpo"><h3>Tratamiento de Keratina</h3><p class="nota">Incluye: Kit + Peine + Brocha</p><label class="sel">Presentación <select class="variante"><option value="0">100 ml — $40.00</option><option value="1" selected>300 ml — $120.00</option><option value="2">1000 ml — $249.00</option></label></select></label>
-    <p class="precio"><span class="monto">$120.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Tratamiento de Keratina", "precios": [40, 120, 249], "textos": ["100 ml", "300 ml", "1000 ml"]}</script></div></article>
-<article class="card" data-cat="Tratamientos" data-name="tratamiento sérum de argán"><div class="foto"><img src="productos/serum.jpg" alt="Tratamiento Sérum de Argán" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
-    <div class="cuerpo"><h3>Tratamiento Sérum de Argán</h3><label class="sel">Presentación <select class="variante"><option value="0">15 ml — $8.00</option><option value="1">50 ml — $24.00</option><option value="2" selected>100 ml — $38.00</option></label></select></label>
-    <p class="precio"><span class="monto">$38.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Tratamiento S\u00e9rum de Arg\u00e1n", "precios": [8, 24, 38], "textos": ["15 ml", "50 ml", "100 ml"]}</script></div></article>
-<article class="card" data-cat="Tratamientos" data-name="shot de reparación instantánea"><div class="foto"><img src="productos/shot.jpg" alt="Shot de Reparación Instantánea" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SH</span></div>
-    <div class="cuerpo"><h3>Shot de Reparación Instantánea</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>Unidad (12 ml) — $6.00</option><option value="1">Caja 12 uds. (12×12 ml) — $60.00</option></label></select></label>
-    <p class="precio"><span class="monto">$6.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Shot de Reparaci\u00f3n Instant\u00e1nea", "precios": [6, 60], "textos": ["Unidad (12 ml)", "Caja 12 uds. (12\u00d712 ml)"]}</script></div></article>
-<article class="card" data-cat="Tratamientos" data-name="mascarilla mágica nutritiva"><div class="foto"><img src="productos/mascarilla.jpg" alt="Mascarilla Mágica Nutritiva" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">MA</span></div>
-    <div class="cuerpo"><h3>Mascarilla Mágica Nutritiva</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>100 ml — $40.00</option><option value="1">500 ml — $40.00</option></label></select></label>
-    <p class="precio"><span class="monto">$40.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Mascarilla M\u00e1gica Nutritiva", "precios": [40, 40], "textos": ["100 ml", "500 ml"]}</script></div></article>
-<article class="card" data-cat="Tratamientos" data-name="mascarilla mágica nutritiva 1000 ml"><div class="foto"><img src="productos/mascarilla-1000.jpg" alt="Mascarilla Mágica Nutritiva 1000 ml" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">MA</span></div>
+<article class="card " data-cat="Tratamientos" data-name="tratamiento de keratina"><div class="foto" title="Ver detalles"><img src="productos/keratina.jpg" alt="Tratamiento de Keratina" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+    <div class="cuerpo"><h3>Tratamiento de Keratina</h3><p class="nota">Incluye: Kit + Peine + Brocha</p><label class="sel">Presentación <select class="variante"><option value="0">100 ml — $40.00</option><option value="1" selected>300 ml — $120.00</option><option value="2">1000 ml — $249.00</option></select></label>
+        <p class="precio"><span class="monto">$120.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Tratamiento de Keratina", "desc": "Tratamiento capilar reconstructor, hidratante y antifrizz, para todo tipo de cabello. Su pH ácido aporta fuerza, suavidad y brillo, elimina hasta el 100% del frizz y brinda un efecto liso hasta por 6 meses.", "ing": "", "img": "productos/keratina.jpg", "consulta": "", "def": 1, "precios": [40, 120, 249], "textos": ["100 ml", "300 ml", "1000 ml"]}</script></article>
+<article class="card " data-cat="Tratamientos" data-name="tratamiento sérum de argán"><div class="foto" title="Ver detalles"><img src="productos/serum.jpg" alt="Tratamiento Sérum de Argán" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+    <div class="cuerpo"><h3>Tratamiento Sérum de Argán</h3><label class="sel">Presentación <select class="variante"><option value="0">15 ml — $8.00</option><option value="1">50 ml — $24.00</option><option value="2" selected>100 ml — $38.00</option></select></label>
+        <p class="precio"><span class="monto">$38.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Tratamiento Sérum de Argán", "desc": "Sérum de argán para cabello, rostro y cuerpo. Aporta hidratación, brillo y máxima suavidad, protege contra los rayos UV y complementa la nutrición del cabello.", "ing": "", "img": "productos/serum.jpg", "consulta": "", "def": 2, "precios": [8, 24, 38], "textos": ["15 ml", "50 ml", "100 ml"]}</script></article>
+<article class="card " data-cat="Tratamientos" data-name="shot de reparación instantánea"><div class="foto" title="Ver detalles"><img src="productos/shot.jpg" alt="Shot de Reparación Instantánea" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SH</span></div>
+    <div class="cuerpo"><h3>Shot de Reparación Instantánea</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>Unidad (12 ml) — $6.00</option><option value="1">Caja 12 uds. (12×12 ml) — $60.00</option></select></label>
+        <p class="precio"><span class="monto">$6.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Shot de Reparación Instantánea", "desc": "Tratamiento de recuperación capilar premium con nanotecnología: penetra y deposita nutrientes directamente en el núcleo del cabello, fortaleciendo su elasticidad y tenacidad. Cabello restaurado y con brillo desde la primera aplicación.", "ing": "", "img": "productos/shot.jpg", "consulta": "", "def": 0, "precios": [6, 60], "textos": ["Unidad (12 ml)", "Caja 12 uds. (12×12 ml)"]}</script></article>
+<article class="card " data-cat="Tratamientos" data-name="mascarilla mágica nutritiva"><div class="foto" title="Ver detalles"><img src="productos/mascarilla.jpg" alt="Mascarilla Mágica Nutritiva" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">MA</span></div>
+    <div class="cuerpo"><h3>Mascarilla Mágica Nutritiva</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>100 ml — $40.00</option><option value="1">500 ml — $40.00</option></select></label>
+        <p class="precio"><span class="monto">$40.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Mascarilla Mágica Nutritiva", "desc": "Tratamiento restaurador en crema de alta tecnología molecular. Reconstruye e hidrata la hebra capilar, devuelve la elasticidad, la suavidad y el brillo natural, reduce el volumen y elimina el frizz.", "ing": "Keratina hidrolizada, colágeno, aceite de marula y jojoba.", "img": "productos/mascarilla.jpg", "consulta": "", "def": 0, "precios": [40, 40], "textos": ["100 ml", "500 ml"]}</script></article>
+<article class="card " data-cat="Tratamientos" data-name="mascarilla mágica nutritiva 1000 ml"><div class="foto" title="Ver detalles"><img src="productos/mascarilla-1000.jpg" alt="Mascarilla Mágica Nutritiva 1000 ml" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">MA</span></div>
     <div class="cuerpo"><h3>Mascarilla Mágica Nutritiva 1000 ml</h3><p class="nota">Presentación grande de 1000 ml</p>
-    <p class="precio"><span class="monto">$38.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Mascarilla M\u00e1gica Nutritiva 1000 ml", "precios": [38], "textos": ["1000 ml"]}</script></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="tratamiento leave in"><div class="foto"><img src="productos/leavein.jpg" alt="Tratamiento Leave In" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
-    <div class="cuerpo"><h3>Tratamiento Leave In</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>100 ml — $35.00</option><option value="1">300 ml — $35.00</option></label></select></label>
-    <p class="precio"><span class="monto">$35.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Tratamiento Leave In", "precios": [35, 35], "textos": ["100 ml", "300 ml"]}</script></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="tratamiento leave in 1000 ml"><div class="foto"><img src="productos/leavein-1000.jpg" alt="Tratamiento Leave In 1000 ml" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+        <p class="precio"><span class="monto">$38.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Mascarilla Mágica Nutritiva 1000 ml", "desc": "La Mascarilla Mágica Nutritiva en su presentación grande de 1000 ml. Reconstruye e hidrata la hebra capilar, devuelve la elasticidad, la suavidad y el brillo natural, reduce el volumen y elimina el frizz.", "ing": "Keratina hidrolizada, colágeno, aceite de marula y jojoba.", "img": "productos/mascarilla-1000.jpg", "consulta": "", "def": 0, "precios": [38], "textos": ["1000 ml"]}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="tratamiento leave in"><div class="foto" title="Ver detalles"><img src="productos/leavein.jpg" alt="Tratamiento Leave In" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+    <div class="cuerpo"><h3>Tratamiento Leave In</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>100 ml — $35.00</option><option value="1">300 ml — $35.00</option></select></label>
+        <p class="precio"><span class="monto">$35.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Tratamiento Leave In", "desc": "Fórmula de uso diario libre de sulfatos y parabenos que reestructura e hidrata la hebra capilar.", "ing": "Keratina hidrolizada, aceite de jojoba, aceite de argán, proteínas, aloe y romero.", "img": "productos/leavein.jpg", "consulta": "", "def": 0, "precios": [35, 35], "textos": ["100 ml", "300 ml"]}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="tratamiento leave in 1000 ml"><div class="foto" title="Ver detalles"><img src="productos/leavein-1000.jpg" alt="Tratamiento Leave In 1000 ml" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
     <div class="cuerpo"><h3>Tratamiento Leave In 1000 ml</h3><p class="nota">Presentación grande de 1000 ml</p>
-    <p class="precio"><span class="monto">$40.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Tratamiento Leave In 1000 ml", "precios": [40], "textos": ["1000 ml"]}</script></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="crema hidratante para rizos"><div class="foto"><img src="productos/crema-rizos.jpg" alt="Crema Hidratante para Rizos" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">CR</span></div>
+        <p class="precio"><span class="monto">$40.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Tratamiento Leave In 1000 ml", "desc": "El Tratamiento Leave In en su presentación grande de 1000 ml. Fórmula de uso diario libre de sulfatos y parabenos que reestructura e hidrata la hebra capilar.", "ing": "Keratina hidrolizada, aceite de jojoba, aceite de argán, proteínas, aloe y romero.", "img": "productos/leavein-1000.jpg", "consulta": "", "def": 0, "precios": [40], "textos": ["1000 ml"]}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="crema hidratante para rizos"><div class="foto" title="Ver detalles"><img src="productos/crema-rizos.jpg" alt="Crema Hidratante para Rizos" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">CR</span></div>
     <div class="cuerpo"><h3>Crema Hidratante para Rizos</h3><p class="nota">300 ml</p>
-    <p class="precio"><span class="monto">$26.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Crema Hidratante para Rizos", "precios": [26], "textos": ["300 ml"]}</script></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="gel hidratante para rizos"><div class="foto"><img src="productos/gel-rizos.jpg" alt="Gel Hidratante para Rizos" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">GE</span></div>
+        <p class="precio"><span class="monto">$26.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Crema Hidratante para Rizos", "desc": "Definición y suavidad sin frizz. Fórmula enriquecida con aceite de argán que hidrata a profundidad y controla el frizz en cabello rizado, crespo y ondulado, con un efecto suave, manejable y brillante sin sensación grasosa.", "ing": "", "img": "productos/crema-rizos.jpg", "consulta": "", "def": 0, "precios": [26], "textos": ["300 ml"]}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="gel hidratante para rizos"><div class="foto" title="Ver detalles"><img src="productos/gel-rizos.jpg" alt="Gel Hidratante para Rizos" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">GE</span></div>
     <div class="cuerpo"><h3>Gel Hidratante para Rizos</h3><p class="nota">300 ml</p>
-    <p class="precio"><span class="monto">$26.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Gel Hidratante para Rizos", "precios": [26], "textos": ["300 ml"]}</script></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="shampoo purificante"><div class="foto"><img src="productos/purificante.jpg" alt="Shampoo Purificante" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SH</span></div>
-        <div class="cuerpo"><h3>Shampoo Purificante</h3><p class="consulta">Consultar disponibilidad</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Shampoo Purificante.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="shampoo de mantenimiento"><div class="foto"><img src="productos/mantenimiento.jpg" alt="Shampoo de Mantenimiento" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SH</span></div>
-        <div class="cuerpo"><h3>Shampoo de Mantenimiento</h3><p class="consulta">Disponible en el Kit Mantenimiento</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Shampoo de Mantenimiento.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Cuidado diario" data-name="acondicionador de mantenimiento"><div class="foto"><img src="productos/mantenimiento.jpg" alt="Acondicionador de Mantenimiento" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">AC</span></div>
-        <div class="cuerpo"><h3>Acondicionador de Mantenimiento</h3><p class="consulta">Disponible en el Kit Mantenimiento</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Acondicionador de Mantenimiento.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Herramientas" data-name="secadora iónica"><div class="foto"><img src="productos/secadora.jpg" alt="Secadora Iónica" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SE</span></div>
+        <p class="precio"><span class="monto">$26.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Gel Hidratante para Rizos", "desc": "Gel de fijación suave y duradera. Fórmula hidratante enriquecida con aceite de argán, con consistencia tipo mantequilla que se distribuye fácil, para un cabello brillante, manejable y definido con acabado natural.", "ing": "", "img": "productos/gel-rizos.jpg", "consulta": "", "def": 0, "precios": [26], "textos": ["300 ml"]}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="shampoo purificante"><div class="foto" title="Ver detalles"><img src="productos/purificante.jpg" alt="Shampoo Purificante" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SH</span></div>
+    <div class="cuerpo"><h3>Shampoo Purificante</h3><p class="consulta">Consultar disponibilidad</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Shampoo%20Purificante.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Shampoo Purificante", "desc": "Limpieza profunda: sus agentes limpiadores desechan los residuos acumulados y dejan el cabello sano, suave y limpio. Su pH alcalino abre la cutícula y prepara el cabello para el tratamiento.", "ing": "Mentol y keratina hidrolizada.", "img": "productos/purificante.jpg", "consulta": "Consultar disponibilidad", "def": 0}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="shampoo de mantenimiento"><div class="foto" title="Ver detalles"><img src="productos/mantenimiento.jpg" alt="Shampoo de Mantenimiento" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SH</span></div>
+    <div class="cuerpo"><h3>Shampoo de Mantenimiento</h3><p class="consulta">Disponible en el Kit Mantenimiento</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Shampoo%20de%20Mantenimiento.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Shampoo de Mantenimiento", "desc": "Shampoo de uso diario libre de sulfatos, de la línea de mantenimiento VERENIZE. Limpieza suave que garantiza el cuidado de los tratamientos capilares, con humectación y nutrición para cada hebra.", "ing": "", "img": "productos/mantenimiento.jpg", "consulta": "Disponible en el Kit Mantenimiento", "def": 0}</script></article>
+<article class="card " data-cat="Cuidado diario" data-name="acondicionador de mantenimiento"><div class="foto" title="Ver detalles"><img src="productos/mantenimiento.jpg" alt="Acondicionador de Mantenimiento" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">AC</span></div>
+    <div class="cuerpo"><h3>Acondicionador de Mantenimiento</h3><p class="consulta">Disponible en el Kit Mantenimiento</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Acondicionador%20de%20Mantenimiento.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Acondicionador de Mantenimiento", "desc": "Acondicionador de uso diario libre de sulfatos, de la línea de mantenimiento VERENIZE. Aporta máxima hidratación y mantiene el cabello sano, suave y con mucho brillo después del tratamiento.", "ing": "", "img": "productos/mantenimiento.jpg", "consulta": "Disponible en el Kit Mantenimiento", "def": 0}</script></article>
+<article class="card " data-cat="Herramientas" data-name="secadora iónica"><div class="foto" title="Ver detalles"><img src="productos/secadora.jpg" alt="Secadora Iónica" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">SE</span></div>
     <div class="cuerpo"><h3>Secadora Iónica</h3><p class="nota">2000 watts · 60Hz 110V</p>
-    <p class="precio"><span class="monto">$200.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Secadora I\u00f3nica", "precios": [200], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Herramientas" data-name="plancha de titanio"><div class="foto"><img src="productos/plancha.jpg" alt="Plancha de Titanio" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">PL</span></div>
+        <p class="precio"><span class="monto">$200.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Secadora Iónica", "desc": "Secadora iónica profesional: reduce el tiempo de secado a la mitad, ideal para cabello largo y abundante. Los iones negativos neutralizan la estática, reducen el frizz y ayudan a cerrar la cutícula para un acabado suave y brillante.", "ing": "Garantía del fabricante: 6 meses por defectos de fábrica.", "img": "productos/secadora.jpg", "consulta": "", "def": 0, "precios": [200], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Herramientas" data-name="plancha de titanio"><div class="foto" title="Ver detalles"><img src="productos/plancha.jpg" alt="Plancha de Titanio" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">PL</span></div>
     <div class="cuerpo"><h3>Plancha de Titanio</h3><p class="nota">Placas de 1.25&quot; hasta 450°F</p>
-    <p class="precio"><span class="monto">$220.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Plancha de Titanio", "precios": [220], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Herramientas" data-name="cepillo redondo"><div class="foto"><img src="productos/cepillo-redondo.jpg" alt="Cepillo Redondo" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">CE</span></div>
+        <p class="precio"><span class="monto">$220.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Plancha de Titanio", "desc": "Plancha de titanio para un resultado óptimo en alisados y ondulados: sus placas brindan un resultado uniforme y sin marcas. Placas flexibles de 1.25\", ligera, cable giratorio de 3 metros, temperatura ajustable hasta 450 °F, voltaje universal 110–240 V y apagado automático en una hora.", "ing": "Garantía del fabricante: 6 meses por defectos de fábrica.", "img": "productos/plancha.jpg", "consulta": "", "def": 0, "precios": [220], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Herramientas" data-name="cepillo redondo"><div class="foto" title="Ver detalles"><img src="productos/cepillo-redondo.jpg" alt="Cepillo Redondo" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">CE</span></div>
     <div class="cuerpo"><h3>Cepillo Redondo</h3>
-    <p class="precio"><span class="monto">$25.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Cepillo Redondo", "precios": [25], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Herramientas" data-name="cepillo cuadrado"><div class="foto"><img src="productos/cepillo-cuadrado.jpg" alt="Cepillo Cuadrado" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">CE</span></div>
+        <p class="precio"><span class="monto">$25.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Cepillo Redondo", "desc": "Cepillo redondo profesional VERENIZE, ideal para el peinado con secadora.", "ing": "", "img": "productos/cepillo-redondo.jpg", "consulta": "", "def": 0, "precios": [25], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Herramientas" data-name="cepillo cuadrado"><div class="foto" title="Ver detalles"><img src="productos/cepillo-cuadrado.jpg" alt="Cepillo Cuadrado" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">CE</span></div>
     <div class="cuerpo"><h3>Cepillo Cuadrado</h3>
-    <p class="precio"><span class="monto">$20.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Cepillo Cuadrado", "precios": [20], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Herramientas" data-name="peine de carbón"><div class="foto"><img src="productos/peine.jpg" alt="Peine de Carbón" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">PE</span></div>
+        <p class="precio"><span class="monto">$20.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Cepillo Cuadrado", "desc": "Cepillo cuadrado profesional VERENIZE para el peinado diario.", "ing": "", "img": "productos/cepillo-cuadrado.jpg", "consulta": "", "def": 0, "precios": [20], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Herramientas" data-name="peine de carbón"><div class="foto" title="Ver detalles"><img src="productos/peine.jpg" alt="Peine de Carbón" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">PE</span></div>
     <div class="cuerpo"><h3>Peine de Carbón</h3>
-    <p class="precio"><span class="monto">$3.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Peine de Carb\u00f3n", "precios": [3], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Herramientas" data-name="brocha profesional"><div class="foto"><img src="productos/brocha.jpg" alt="Brocha Profesional" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">BR</span></div>
+        <p class="precio"><span class="monto">$3.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Peine de Carbón", "desc": "Peine de carbón profesional VERENIZE.", "ing": "", "img": "productos/peine.jpg", "consulta": "", "def": 0, "precios": [3], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Herramientas" data-name="brocha profesional"><div class="foto" title="Ver detalles"><img src="productos/brocha.jpg" alt="Brocha Profesional" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">BR</span></div>
     <div class="cuerpo"><h3>Brocha Profesional</h3>
-    <p class="precio"><span class="monto">$3.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Brocha Profesional", "precios": [3], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Herramientas" data-name="kimono verenize"><div class="foto"><img src="productos/kimono.jpg" alt="Kimono Verenize" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
+        <p class="precio"><span class="monto">$3.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Brocha Profesional", "desc": "Brocha profesional VERENIZE para la aplicación de tratamientos y tintes.", "ing": "", "img": "productos/brocha.jpg", "consulta": "", "def": 0, "precios": [3], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Herramientas" data-name="kimono verenize"><div class="foto" title="Ver detalles"><img src="productos/kimono.jpg" alt="Kimono Verenize" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
     <div class="cuerpo"><h3>Kimono Verenize</h3><p class="nota">Talla única</p>
-    <p class="precio"><span class="monto">$28.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Kimono Verenize", "precios": [28], "textos": ["Talla \u00fanica"]}</script></div></article>
-<article class="card" data-cat="Reparación avanzada" data-name="vereplex pro"><div class="foto"><img src="productos/vereplex.jpg" alt="Vereplex PRO" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VE</span></div>
-    <div class="cuerpo"><h3>Vereplex PRO</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>120 ml — $140.00</option><option value="1">500 ml — $140.00</option></label></select></label>
-    <p class="precio"><span class="monto">$140.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Vereplex PRO", "precios": [140, 140], "textos": ["120 ml", "500 ml"]}</script></div></article>
-<article class="card" data-cat="Reparación avanzada" data-name="vlocker"><div class="foto"><img src="productos/vereplex.jpg" alt="Vlocker" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VL</span></div>
-        <div class="cuerpo"><h3>Vlocker</h3><p class="consulta">Sistema Vereplex PRO · Consultar</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Vlocker.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Reparación avanzada" data-name="vonder"><div class="foto"><img src="productos/vereplex.jpg" alt="Vonder" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VO</span></div>
-        <div class="cuerpo"><h3>Vonder</h3><p class="consulta">Sistema Vereplex PRO · Consultar</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Vonder.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Reparación avanzada" data-name="vuilder"><div class="foto"><img src="productos/vereplex.jpg" alt="Vuilder" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VU</span></div>
-        <div class="cuerpo"><h3>Vuilder</h3><p class="consulta">Sistema Vereplex PRO · Consultar</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Vuilder.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Material profesional" data-name="poster verenize"><div class="foto sin-foto"><span class="iniciales">PO</span></div>
+        <p class="precio"><span class="monto">$28.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Kimono Verenize", "desc": "Kimono de tela ligera y repelente, ideal para la aplicación de tratamientos capilares: no se mancha con tintes ni decolorantes, es fácil de limpiar y tiene un diseño práctico y cómodo.", "ing": "", "img": "productos/kimono.jpg", "consulta": "", "def": 0, "precios": [28], "textos": ["Talla única"]}</script></article>
+<article class="card " data-cat="Reparación avanzada" data-name="vereplex pro"><div class="foto" title="Ver detalles"><img src="productos/vereplex.jpg" alt="Vereplex PRO" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VE</span></div>
+    <div class="cuerpo"><h3>Vereplex PRO</h3><label class="sel">Presentación <select class="variante"><option value="0" selected>120 ml — $140.00</option><option value="1">500 ml — $140.00</option></select></label>
+        <p class="precio"><span class="monto">$140.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Vereplex PRO", "desc": "Sistema de recuperación capilar premium con nanotecnología. Protege la hebra antes, durante y después de los procesos químicos, depositando nutrientes en el núcleo del cabello y fortaleciendo su elasticidad y tenacidad. Diseñado para cabello muy procesado.", "ing": "", "img": "productos/vereplex.jpg", "consulta": "", "def": 0, "precios": [140, 140], "textos": ["120 ml", "500 ml"]}</script></article>
+<article class="card " data-cat="Reparación avanzada" data-name="vlocker"><div class="foto" title="Ver detalles"><img src="productos/vereplex.jpg" alt="Vlocker" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VL</span></div>
+    <div class="cuerpo"><h3>Vlocker</h3><p class="consulta">Sistema Vereplex PRO · Consultar</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Vlocker.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Vlocker", "desc": "Componente del sistema Vereplex PRO, el tratamiento de recuperación capilar premium con nanotecnología para proteger la hebra antes, durante y después de los procesos químicos.", "ing": "", "img": "productos/vereplex.jpg", "consulta": "Sistema Vereplex PRO · Consultar", "def": 0}</script></article>
+<article class="card " data-cat="Reparación avanzada" data-name="vonder"><div class="foto" title="Ver detalles"><img src="productos/vereplex.jpg" alt="Vonder" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VO</span></div>
+    <div class="cuerpo"><h3>Vonder</h3><p class="consulta">Sistema Vereplex PRO · Consultar</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Vonder.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Vonder", "desc": "Componente del sistema Vereplex PRO, el tratamiento de recuperación capilar premium con nanotecnología para proteger la hebra antes, durante y después de los procesos químicos.", "ing": "", "img": "productos/vereplex.jpg", "consulta": "Sistema Vereplex PRO · Consultar", "def": 0}</script></article>
+<article class="card " data-cat="Reparación avanzada" data-name="vuilder"><div class="foto" title="Ver detalles"><img src="productos/vereplex.jpg" alt="Vuilder" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">VU</span></div>
+    <div class="cuerpo"><h3>Vuilder</h3><p class="consulta">Sistema Vereplex PRO · Consultar</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Vuilder.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Vuilder", "desc": "Componente del sistema Vereplex PRO, el tratamiento de recuperación capilar premium con nanotecnología para proteger la hebra antes, durante y después de los procesos químicos.", "ing": "", "img": "productos/vereplex.jpg", "consulta": "Sistema Vereplex PRO · Consultar", "def": 0}</script></article>
+<article class="card " data-cat="Material profesional" data-name="poster verenize"><div class="foto sin-foto"><span class="iniciales">PO</span></div>
     <div class="cuerpo"><h3>Poster Verenize</h3>
-    <p class="precio"><span class="monto">$10.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Poster Verenize", "precios": [10], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Material profesional" data-name="polo verenize"><div class="foto sin-foto"><span class="iniciales">PO</span></div>
+        <p class="precio"><span class="monto">$10.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Poster Verenize", "desc": "Poster oficial de la marca VERENIZE para tu salón.", "ing": "", "img": "", "consulta": "", "def": 0, "precios": [10], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Material profesional" data-name="polo verenize"><div class="foto sin-foto"><span class="iniciales">PO</span></div>
     <div class="cuerpo"><h3>Polo Verenize</h3><p class="nota">Prenda de marca</p>
-    <p class="precio"><span class="monto">$20.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Polo Verenize", "precios": [20], "textos": ["Pieza"]}</script></div></article>
-<article class="card" data-cat="Material profesional" data-name="promo bag verenize"><div class="foto sin-foto"><span class="iniciales">PR</span></div>
-        <div class="cuerpo"><h3>Promo Bag Verenize</h3><p class="consulta">Consultar disponibilidad</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Promo Bag Verenize.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Material profesional" data-name="catálogo verenize"><div class="foto sin-foto"><span class="iniciales">CA</span></div>
-        <div class="cuerpo"><h3>Catálogo Verenize</h3><p class="consulta">Consultar disponibilidad</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Catálogo Verenize.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Kits" data-name="kit mantenimiento"><div class="foto"><img src="productos/mantenimiento.jpg" alt="Kit Mantenimiento" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
+        <p class="precio"><span class="monto">$20.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Polo Verenize", "desc": "Polo oficial de la marca VERENIZE.", "ing": "", "img": "", "consulta": "", "def": 0, "precios": [20], "textos": ["Pieza"]}</script></article>
+<article class="card " data-cat="Material profesional" data-name="promo bag verenize"><div class="foto sin-foto"><span class="iniciales">PR</span></div>
+    <div class="cuerpo"><h3>Promo Bag Verenize</h3><p class="consulta">Consultar disponibilidad</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Promo%20Bag%20Verenize.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Promo Bag Verenize", "desc": "Bolsa promocional oficial de la marca VERENIZE.", "ing": "", "img": "", "consulta": "Consultar disponibilidad", "def": 0}</script></article>
+<article class="card " data-cat="Material profesional" data-name="catálogo verenize"><div class="foto sin-foto"><span class="iniciales">CA</span></div>
+    <div class="cuerpo"><h3>Catálogo Verenize</h3><p class="consulta">Consultar disponibilidad</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Cat%C3%A1logo%20Verenize.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Catálogo Verenize", "desc": "Catálogo impreso de productos VERENIZE.", "ing": "", "img": "", "consulta": "Consultar disponibilidad", "def": 0}</script></article>
+<article class="card " data-cat="Kits" data-name="kit mantenimiento"><div class="foto" title="Ver detalles"><img src="productos/mantenimiento.jpg" alt="Kit Mantenimiento" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
     <div class="cuerpo"><h3>Kit Mantenimiento</h3><p class="nota">Shampoo de Mantenimiento + Acondicionador de Mantenimiento</p>
-    <p class="precio"><span class="monto">$100.00</span> <span class="envio">+ envío</span></p>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Kit Mantenimiento", "precios": [100], "textos": ["Kit"]}</script></div></article>
-<article class="card" data-cat="Kits" data-name="travel kit"><div class="foto"><img src="productos/travel-kit.jpg" alt="Travel Kit" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
+        <p class="precio"><span class="monto">$100.00</span> <span class="envio">+ envío</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Kit Mantenimiento", "desc": "El dúo de mantenimiento diario VERENIZE: shampoo y acondicionador libres de sulfatos, para cuidar en casa los tratamientos capilares, con humectación, nutrición y brillo.", "ing": "", "img": "productos/mantenimiento.jpg", "consulta": "", "def": 0, "precios": [100], "textos": ["Kit"]}</script></article>
+<article class="card " data-cat="Kits" data-name="travel kit"><div class="foto" title="Ver detalles"><img src="productos/travel-kit.jpg" alt="Travel Kit" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">TR</span></div>
     <div class="cuerpo"><h3>Travel Kit</h3><p class="nota">Shampoo Mant., Acondicionador Mant., Mascarilla Mágica, Sérum de Argán y Leave In</p>
-    <p class="precio"><span class="monto">$70.00</span> <span class="envio">+ envío</span></p><span class="tachado">$113.00</span> <span class="ahorro">Ahorras $43.00</span>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Travel Kit", "precios": [70], "textos": ["Kit"]}</script></div></article>
-<article class="card" data-cat="Kits" data-name="kit demo"><div class="foto"><img src="productos/keratina.jpg" alt="Kit Demo" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
+        <p class="precio"><span class="monto">$70.00</span> <span class="envio">+ envío</span></p><p><span class="tachado">$113.00</span> <span class="ahorro">Ahorras $43.00</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Travel Kit", "desc": "Toda la línea en tamaño de viaje: shampoo y acondicionador de mantenimiento, mascarilla mágica nutritiva, sérum de argán y leave in, en presentaciones de 100 ml.", "ing": "", "img": "productos/travel-kit.jpg", "consulta": "", "def": 0, "precios": [70], "textos": ["Kit"]}</script></article>
+<article class="card " data-cat="Kits" data-name="kit demo"><div class="foto" title="Ver detalles"><img src="productos/keratina.jpg" alt="Kit Demo" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
     <div class="cuerpo"><h3>Kit Demo</h3><p class="nota">Tratamiento de Keratina, Shampoo Mant., Mascarilla Mágica, Sérum de Argán y Leave In</p>
-    <p class="precio"><span class="monto">$45.00</span> <span class="envio">+ envío</span></p><span class="tachado">$233.00</span> <span class="ahorro">Ahorras $188.00</span>
-    <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
-    <script type="application/json" class="datos">{"nombre": "Kit Demo", "precios": [45], "textos": ["Kit"]}</script></div></article>
-<article class="card" data-cat="Kits" data-name="kit reparación"><div class="foto"><img src="productos/mascarilla.jpg" alt="Kit Reparación" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
-        <div class="cuerpo"><h3>Kit Reparación</h3><p class="nota">Mascarilla Mágica, Sérum de Argán y Leave In</p><p class="consulta">Consultar</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Kit Reparación.">Consultar por WhatsApp</a></div></article>
-<article class="card" data-cat="Kits" data-name="kit vereplex pro"><div class="foto"><img src="productos/vereplex.jpg" alt="Kit Vereplex PRO" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
-        <div class="cuerpo"><h3>Kit Vereplex PRO</h3><p class="nota">Vlocker, Vonder y Vuilder</p><p class="consulta">Consultar</p>
-        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola, quiero consultar por: Kit Vereplex PRO.">Consultar por WhatsApp</a></div></article>
+        <p class="precio"><span class="monto">$45.00</span> <span class="envio">+ envío</span></p><p><span class="tachado">$233.00</span> <span class="ahorro">Ahorras $188.00</span></p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn pedir" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Kit Demo", "desc": "Kit de demostración para conocer la línea VERENIZE: tratamiento de keratina, shampoo de mantenimiento, mascarilla mágica nutritiva, sérum de argán y leave in.", "ing": "", "img": "productos/keratina.jpg", "consulta": "", "def": 0, "precios": [45], "textos": ["Kit"]}</script></article>
+<article class="card " data-cat="Kits" data-name="kit reparación"><div class="foto" title="Ver detalles"><img src="productos/mascarilla.jpg" alt="Kit Reparación" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
+    <div class="cuerpo"><h3>Kit Reparación</h3><p class="nota">Mascarilla Mágica, Sérum de Argán y Leave In</p><p class="consulta">Consultar</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Kit%20Reparaci%C3%B3n.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Kit Reparación", "desc": "Kit de reparación con mascarilla mágica nutritiva, sérum de argán y leave in.", "ing": "", "img": "productos/mascarilla.jpg", "consulta": "Consultar", "def": 0}</script></article>
+<article class="card " data-cat="Kits" data-name="kit vereplex pro"><div class="foto" title="Ver detalles"><img src="productos/vereplex.jpg" alt="Kit Vereplex PRO" loading="lazy" onerror="this.parentNode.classList.add('sin-foto');this.remove()"><span class="iniciales">KI</span></div>
+    <div class="cuerpo"><h3>Kit Vereplex PRO</h3><p class="nota">Vlocker, Vonder y Vuilder</p><p class="consulta">Consultar</p>
+        <button class="ver" type="button">Ver detalles</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://wa.me/12397636628?text=Hola%2C%20quiero%20consultar%20por%3A%20Kit%20Vereplex%20PRO.">Consultar por WhatsApp</a></div>
+    <script type="application/json" class="datos">{"nombre": "Kit Vereplex PRO", "desc": "El sistema completo Vereplex PRO: Vlocker, Vonder y Vuilder, recuperación capilar premium con nanotecnología para procesos químicos.", "ing": "", "img": "productos/vereplex.jpg", "consulta": "Consultar", "def": 0}</script></article>
 </main>
 <p class="vacio" id="vacio">No se encontró ningún producto con ese nombre.</p>
+<section class="seccion"><h2>Preguntas frecuentes</h2></section>
+<div class="faq">
+<details><summary>¿Cómo hago un pedido?</summary><p>Toca el botón «Pedir por WhatsApp» del producto que quieres: se abre WhatsApp con el mensaje ya escrito con el producto y la presentación. Ahí confirmamos disponibilidad, el envío y el pago.</p></details>
+<details><summary>¿El envío está incluido en el precio?</summary><p>No. Todos los precios son + envío: el costo del envío se calcula según tu ciudad y te lo confirmo por WhatsApp antes de cerrar tu pedido, sin sorpresas.</p></details>
+<details><summary>¿Cuánto tarda el envío?</summary><p>El tiempo de envío se confirma al hacer tu pedido por WhatsApp, según tu ciudad y la disponibilidad del producto.</p></details>
+<details><summary>¿Qué formas de pago aceptan?</summary><p>Las formas de pago se confirman por WhatsApp al momento de hacer tu pedido.</p></details>
+<details><summary>¿Los productos son originales?</summary><p>Sí, son productos VERENIZE originales. Soy asesora de la marca y te atiendo personalmente para recomendarte lo mejor según tu cabello.</p></details>
+</div>
 <footer>
-<p><b>Yani's Beauty Supply</b> · Productos VERENIZE originales</p>
+<p><b>Yani's Beauty Supply</b> · Productos VERENIZE originales · Asesora de la marca</p>
 <p>Pedidos por WhatsApp: <a href="https://wa.me/12397636628" target="_blank" rel="noopener">+1 (239) 763-6628</a></p>
 <p>Precios en USD, sin envío incluido.</p>
 </footer>
+<a class="wa-flotante" href="https://wa.me/12397636628" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.2c1.4.8 3 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2 1 1-3.1-.2-.3c-1-1.5-1.5-3.2-1.5-5C7.5 10.1 11.3 6.4 16 6.4S24.5 10.1 24.5 15.9 20.7 24.7 16 24.7zm5.2-6.5c-.3-.1-1.7-.8-1.9-.9-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.8-2-1.5-.5-.6-.9-1.3-1-1.5-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9.7 1.4 1.7 2.8 3 3.9 1.5 1.3 2.8 2 4.2 2.4.5.2 1 .1 1.3-.1.4-.2 1-.9 1.1-1.4.1-.4.1-.8 0-.9l-.4-.3z"/></svg></a>
+<div class="modal-fondo" id="modalFondo">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="cerrar" id="modalCerrar" type="button" aria-label="Cerrar">✕</button>
+    <div class="m-foto" id="mFoto"><img id="mImg" alt=""><span class="iniciales" id="mIni"></span></div>
+    <div class="m-cuerpo">
+      <h3 id="mNombre"></h3>
+      <p class="m-desc" id="mDesc"></p>
+      <p class="m-ing" id="mIng"></p>
+      <label class="sel" id="mSelWrap">Presentación <select id="mSel"></select></label>
+      <p class="precio" id="mPrecioWrap"><span class="monto" id="mMonto"></span> <span class="envio">+ envío</span></p>
+      <p class="consulta" id="mConsulta"></p>
+      <a class="btn" id="mBtn" target="_blank" rel="noopener" href="#">Pedir por WhatsApp</a>
+    </div>
+  </div>
+</div>
 <script>
 const WA = "12397636628";
 function enlace(nombre, texto, precio) {
   const msg = "Hola, quiero pedir: " + nombre + (texto ? " (" + texto + ")" : "") + (precio ? " — $" + precio.toFixed(2) + " + envío" : "") + ". ¿Me confirmas disponibilidad y el costo del envío, por favor?";
   return "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
 }
+function datosDe(card) { return JSON.parse(card.querySelector(".datos").textContent); }
 document.querySelectorAll(".card").forEach(card => {
-  const datosEl = card.querySelector(".datos");
-  if (!datosEl) return;
-  const datos = JSON.parse(datosEl.textContent);
+  const datos = datosDe(card);
   const sel = card.querySelector(".variante");
   const monto = card.querySelector(".monto");
   const btn = card.querySelector(".pedir");
   function refrescar() {
-    const i = sel ? parseInt(sel.value, 10) : 0;
+    if (!datos.precios) return;
+    const i = sel ? parseInt(sel.value, 10) : (datos.def || 0);
     const precio = datos.precios[i];
     if (monto) monto.textContent = "$" + precio.toFixed(2);
-    btn.href = enlace(datos.nombre, datos.textos[i], precio);
+    if (btn) btn.href = enlace(datos.nombre, datos.textos[i], precio);
   }
   if (sel) sel.addEventListener("change", refrescar);
   refrescar();
+  card.querySelector(".foto").addEventListener("click", () => abrirModal(datos));
+  const ver = card.querySelector(".ver");
+  if (ver) ver.addEventListener("click", () => abrirModal(datos));
 });
+const fondo = document.getElementById("modalFondo");
+let mDatos = null;
+function abrirModal(datos) {
+  mDatos = datos;
+  document.getElementById("mNombre").textContent = datos.nombre;
+  document.getElementById("mDesc").textContent = datos.desc || "";
+  const ing = document.getElementById("mIng");
+  if (datos.ing) {
+    const etiqueta = datos.ing.indexOf("Garantía") === 0 ? "" : "<b>Ingredientes activos:</b> ";
+    ing.innerHTML = etiqueta + datos.ing.replace(/</g, "&lt;");
+    ing.style.display = "";
+  } else { ing.style.display = "none"; }
+  const foto = document.getElementById("mFoto");
+  const img = document.getElementById("mImg");
+  document.getElementById("mIni").textContent = datos.nombre.substring(0, 2).toUpperCase();
+  if (datos.img) { img.src = datos.img; img.alt = datos.nombre; img.style.display = ""; foto.classList.remove("sin-foto"); }
+  else { img.style.display = "none"; foto.classList.add("sin-foto"); }
+  const selWrap = document.getElementById("mSelWrap");
+  const sel = document.getElementById("mSel");
+  const precioWrap = document.getElementById("mPrecioWrap");
+  const consulta = document.getElementById("mConsulta");
+  const btn = document.getElementById("mBtn");
+  if (datos.precios) {
+    sel.innerHTML = "";
+    datos.textos.forEach((t, i) => {
+      const o = document.createElement("option");
+      o.value = i; o.textContent = t + " — $" + datos.precios[i].toFixed(2);
+      sel.appendChild(o);
+    });
+    sel.value = datos.def || 0;
+    selWrap.style.display = datos.textos.length > 1 ? "" : "none";
+    precioWrap.style.display = ""; consulta.style.display = "none";
+    btn.textContent = "Pedir por WhatsApp";
+    mRefrescar();
+  } else {
+    selWrap.style.display = "none"; precioWrap.style.display = "none";
+    consulta.textContent = datos.consulta || "";
+    consulta.style.display = "";
+    btn.textContent = "Consultar por WhatsApp";
+    btn.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent("Hola, quiero consultar por: " + datos.nombre + ".");
+  }
+  fondo.classList.add("abierto");
+  document.body.style.overflow = "hidden";
+}
+function mRefrescar() {
+  const sel = document.getElementById("mSel");
+  const i = parseInt(sel.value, 10) || 0;
+  document.getElementById("mMonto").textContent = "$" + mDatos.precios[i].toFixed(2);
+  document.getElementById("mBtn").href = enlace(mDatos.nombre, mDatos.textos[i], mDatos.precios[i]);
+}
+document.getElementById("mSel").addEventListener("change", mRefrescar);
+function cerrarModal() { fondo.classList.remove("abierto"); document.body.style.overflow = ""; }
+document.getElementById("modalCerrar").addEventListener("click", cerrarModal);
+fondo.addEventListener("click", e => { if (e.target === fondo) cerrarModal(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") cerrarModal(); });
 let catActiva = "Todos";
 function filtrar() {
   const q = document.getElementById("buscar").value.trim().toLowerCase();
   let visibles = 0;
-  document.querySelectorAll(".card").forEach(card => {
+  document.querySelectorAll("#grid .card").forEach(card => {
     const okCat = catActiva === "Todos" || card.dataset.cat === catActiva;
     const okQ = !q || card.dataset.name.includes(q);
     const show = okCat && okQ;
